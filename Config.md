@@ -24,11 +24,9 @@ If the value is an object, the mob will spawn with a random scaling factor betwe
 The object always needs to have these 3 keys:  
  - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10  
  - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10  
- - `type` - The type of distribution. This is a string.  
-  
-The type can be either `uniform` or `gaussian`.  
- - `uniform` will cause the scaling factor to be evenly distributed between the min and max scaling
- - `gaussian` will cause the scaling factor to be distributed according to a gaussian distribution. This causes that most mobs will spawn with a scaling factor close to the center of the min and max scaling. So the extreme large and small mobs will spawn less often.  
+ - `type` - The type of distribution. This is a string. The type can be either `uniform` or `gaussian`.  
+     - `uniform` will cause the scaling factor to be evenly distributed between the min and max scaling
+     - `gaussian` will cause the scaling factor to be distributed according to a gaussian distribution. This causes that most mobs will spawn with a scaling factor close to the center of the min and max scaling. So the extreme large and small mobs will spawn less often.  
   
 Example for an object:
 ```json	
