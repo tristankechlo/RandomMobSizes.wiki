@@ -5,7 +5,7 @@ After you changed the config you need to reload the config with the command `/ra
 
 
 ## Location
-The config can bei found here `./minecraft/config/random_mob_sizes.json`  
+The config can be found here `./minecraft/config/random_mob_sizes.json`  
 You can edit the config with any text editor. One with syntax highlighting for json is recommended.  
 You can check if the config has a valid json-syntax with [this website](https://jsonlint.com).
 
