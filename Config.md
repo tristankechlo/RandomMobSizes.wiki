@@ -21,7 +21,7 @@ Example for a number: `"minecraft:cow": 0.75`, this would cause all cows to spaw
 
 #### Random Scaling
 If the value is an object, the mob will spawn with a random scaling factor between the min and max scaling.  
-The object has always needs to have these 3 keys:  
+The object always needs to have these 3 keys:  
  - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10  
  - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10  
  - `type` - The type of distribution. This is a string.  
