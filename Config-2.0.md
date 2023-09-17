@@ -1,6 +1,7 @@
 WIP
 
 ## Default Config
+the default config will look like this
 ```json
 {
     "default_scaling": {
