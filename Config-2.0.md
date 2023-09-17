@@ -1,4 +1,24 @@
-WIP
+With the config you can configure which mobs can spawn in which sizes.  
+When a mob is not in the config it will spawn with the default size.  
+After you changed the config you need to reload the config with the command `/random_mob_sizes config reload` or restart the game.
+
+## Location
+The config can be found here `./minecraft/config/random_mob_sizes.json`  
+You can edit the config with any text editor. One with syntax highlighting for json is recommended.  
+You can check if the config has a valid json-syntax with [this website](https://jsonlint.com).
+
+## Structure
+
+### default_scaling
+### whitelist
+### blacklist
+### keep_scaling_on_conversion
+### scaling_overrides
+
+## Scaling Types
+### Static Scaling
+### Uniform Scaling
+### Gaussian Scaling
 
 ## Default Config
 the default config will look like this
