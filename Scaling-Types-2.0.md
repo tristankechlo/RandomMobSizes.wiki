@@ -1,4 +1,4 @@
-### Attribute Scaling Values
+## Attribute Scaling Values
 following values are possible for the previous attribute scaling types
 - none => no scaling for the corresponding attribute
 - normal => same scaling as the mob size
