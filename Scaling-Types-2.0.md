@@ -11,8 +11,12 @@ following values are possible for the previous attribute scaling types
 - inverse_square => scaling is squared and inversed `(1 / (scaling ✱ scaling))`
 
 ## Static Scaling
-the mob will always scaled by the amount specified  
-can be easily setup in the config like this `"minecraft:bat": 1.25`, this will be parsed and converted to  
+The mob will always scaled by the amount specified.  
+  
+**Keys:**
+ - `scaling` - The scaling factor. This is a number between 0 and 10
+  
+Can be easily setup in the config like this `"minecraft:bat": 1.25`, this will be parsed and converted to:  
 ```json
 "minecraft:bat": {
     "type": "static",
@@ -22,8 +26,47 @@ can be easily setup in the config like this `"minecraft:bat": 1.25`, this will b
     "scale_speed": "normal"
 }
 ```
-this would cause all newly spawned bats to be 25% larger than normal, their attributes (health, damage and speed) would be scaled alongside
+This would cause all newly spawned bats to be 25% larger than normal, their attributes (health, damage and speed) would be scaled alongside.
 
 ## Uniform Scaling
+Will cause the scaling factor to be evenly distributed between the min and max scaling (random value between min and max)  
+  
+**Keys:**
+ - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10
+ - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10
+ - `scale_health` - see page start [here](#attribute-scaling-values)
+ - `scale_damage` - see page start [here](#attribute-scaling-values)
+ - `scale_speed` - see page start  [here](#attribute-scaling-values)
+  
+**Example:**
+```json
+{
+    "type": "uniform",
+    "min_scaling": 0.5,
+    "max_scaling": 1.5,
+    "scale_health": "normal",
+    "scale_damage": "normal",
+    "scale_speed": "normal"
+}
+```
 
 ## Gaussian Scaling
+Will cause the scaling factor to be distributed according to a gaussian distribution.  
+This causes that most mobs will spawn with a scaling factor close to the center of the min and max scaling.  
+So the extreme large and small mobs will spawn less often.  
+  
+**Keys:**
+ - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10  
+ - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10  
+  
+**Example:**
+```json
+{
+    "type": "gaussian",
+    "min_scaling": 0.5,
+    "max_scaling": 1.5,
+    "scale_health": "normal",
+    "scale_damage": "normal",
+    "scale_speed": "normal"
+}
+```
