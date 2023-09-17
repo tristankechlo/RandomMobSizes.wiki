@@ -8,7 +8,6 @@ You can edit the config with any text editor. One with syntax highlighting for j
 You can check if the config has a valid json-syntax with [this website](https://jsonlint.com).
 
 ## Structure
-
 ### default_scaling
 ### whitelist
 ### blacklist
@@ -16,6 +15,12 @@ You can check if the config has a valid json-syntax with [this website](https://
 ### scaling_overrides
 
 ## Scaling Types
+#### Attribute Scaling
+- none => no scaling for the corresponding attribute
+- normal => same scaling as the mob size
+- square => scaling is squared `(scaling ✱ scaling)`
+- inverse => scaling is inversed, attribute value gets lower when the mob gets larger and vice versa `(1 / scaling)`
+- inverse_square => scaling is squared and inversed `(1 / (scaling ✱ scaling))`
 ### Static Scaling
 ### Uniform Scaling
 ### Gaussian Scaling
