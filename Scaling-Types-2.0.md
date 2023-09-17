@@ -1,7 +1,3 @@
-### Attribute Scaling
-all scaling types accept the scaling for the mob attribute health, damage and movement_speed  
-the corresponding keys are `scale_health`, `scale_damage` and `scale_speed`
-
 ### Attribute Scaling Values
 following values are possible for the previous attribute scaling types
 - none => no scaling for the corresponding attribute
@@ -15,6 +11,9 @@ The mob will always scaled by the amount specified.
   
 **Keys:**
  - `scaling` - The scaling factor. This is a number between 0 and 10
+ - `scale_health` - how the health should be scaled, values see page start [here](#attribute-scaling-values)
+ - `scale_damage` - how the damage should be scaled, values see page start [here](#attribute-scaling-values)
+ - `scale_speed` - how the movement_speed should be scaled, values see page start  [here](#attribute-scaling-values)
   
 Can be easily setup in the config like this `"minecraft:bat": 1.25`, this will be parsed and converted to:  
 ```json
@@ -34,9 +33,9 @@ Will cause the scaling factor to be evenly distributed between the min and max s
 **Keys:**
  - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10
  - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10
- - `scale_health` - see page start [here](#attribute-scaling-values)
- - `scale_damage` - see page start [here](#attribute-scaling-values)
- - `scale_speed` - see page start  [here](#attribute-scaling-values)
+ - `scale_health` - how the health should be scaled, values see page start [here](#attribute-scaling-values)
+ - `scale_damage` - how the damage should be scaled, values see page start [here](#attribute-scaling-values)
+ - `scale_speed` - how the movement_speed should be scaled, values see page start  [here](#attribute-scaling-values)
   
 **Example:**
 ```json
@@ -56,8 +55,11 @@ This causes that most mobs will spawn with a scaling factor close to the center 
 So the extreme large and small mobs will spawn less often.  
   
 **Keys:**
- - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10  
- - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10  
+ - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10
+ - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10
+ - `scale_health` - how the health should be scaled, values see page start [here](#attribute-scaling-values)
+ - `scale_damage` - how the damage should be scaled, values see page start [here](#attribute-scaling-values)
+ - `scale_speed` - how the movement_speed should be scaled, values see page start  [here](#attribute-scaling-values)
   
 **Example:**
 ```json
