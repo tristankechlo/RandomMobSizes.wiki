@@ -9,10 +9,28 @@ You can check if the config has a valid json-syntax with [this website](https://
 
 ## Structure
 ### default_scaling
+**Datatype**: ScalingType => see [[Scaling Types|Scaling-Types-2.0]] for more information.  
+This scaling will be applied that are listed inside the whitelist, unless they are also listed in the blacklist.  
+If an entity has an entry in `scaling_overrides`, that scaling will be used instead of this default scaling.
+
 ### whitelist
+**Datatype**: JsonArray => array/list of strings where each entry is a registered minecraft entity  
+All entities listed in here will have the scaling from `default_scaling` applied, unless they are blacklisted or additionally defined in `scaling_overrides`.  
+Supports wildcards to add all entities from another mod. Example `minecraft:*`  
+
 ### blacklist
+**Datatype**: JsonArray => array/list of strings where each entry is a registered minecraft entity  
+All entities listed in here will not have the `default_scaling` applied, they still can have an entry in `scaling_overrides`.  
+Supports wildcards to add all entities from another mod. Example `minecraft:*`  
+
 ### keep_scaling_on_conversion
+**Datatype**: Boolean => either true or false  
+Whether or not mobs should keeps its scaling when it they convert from one mob to another.  
+This happens for example when a zombie villager is cured to a normal villager.
+
 ### scaling_overrides
+**Datatype**: Key-Value-Map => entity string as key and a Scaling Type as value
+
 
 ## Default Config
 the default config will look like this
