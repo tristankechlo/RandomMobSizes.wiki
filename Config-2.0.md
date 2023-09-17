@@ -29,7 +29,7 @@ Whether or not mobs should keeps its scaling when it they convert from one mob t
 This happens for example when a zombie villager is cured to a normal villager.
 
 ### scaling_overrides
-**Datatype**: Key-Value-Map => entity string as key and a Scaling Type as value
+**Datatype**: Key-Value-Map => entity string as key and a [[Scaling Type|Scaling-Types-2.0]] as value
 
 
 ## Default Config
