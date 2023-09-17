@@ -66,7 +66,7 @@ So the extreme large and small mobs will spawn less often.
 ```
 
 ## Attribute Scaling Values
-following values are possible for the previous attribute scaling types
+following values are possible for the previous attribute scaling types (`scale_health`, `scale_damage` and `scale_speed`)
 - none => no scaling for the corresponding attribute
 - normal => same scaling as the mob size
 - square => scaling is squared `(scaling ✱ scaling)`
