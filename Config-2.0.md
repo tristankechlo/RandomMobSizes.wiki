@@ -14,17 +14,6 @@ You can check if the config has a valid json-syntax with [this website](https://
 ### keep_scaling_on_conversion
 ### scaling_overrides
 
-## Scaling Types
-#### Attribute Scaling
-- none => no scaling for the corresponding attribute
-- normal => same scaling as the mob size
-- square => scaling is squared `(scaling ✱ scaling)`
-- inverse => scaling is inversed, attribute value gets lower when the mob gets larger and vice versa `(1 / scaling)`
-- inverse_square => scaling is squared and inversed `(1 / (scaling ✱ scaling))`
-### Static Scaling
-### Uniform Scaling
-### Gaussian Scaling
-
 ## Default Config
 the default config will look like this
 ```json
