@@ -1,4 +1,3 @@
-## Command Structure
 this mod currently adds the following commands:
 
 ### `/random_mob_sizes`
