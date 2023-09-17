@@ -1,19 +1,11 @@
-## Attribute Scaling Values
-following values are possible for the previous attribute scaling types
-- none => no scaling for the corresponding attribute
-- normal => same scaling as the mob size
-- square => scaling is squared `(scaling ✱ scaling)`
-- inverse => scaling is inversed, attribute value gets lower when the mob gets larger and vice versa `(1 / scaling)`
-- inverse_square => scaling is squared and inversed `(1 / (scaling ✱ scaling))`
-
 ## Static Scaling
 The mob will always scaled by the amount specified.  
   
 **Keys:**
  - `scaling` - The scaling factor. This is a number between 0 and 10
- - `scale_health` - how the health should be scaled, values see page start [here](#attribute-scaling-values)
- - `scale_damage` - how the damage should be scaled, values see page start [here](#attribute-scaling-values)
- - `scale_speed` - how the movement_speed should be scaled, values see page start  [here](#attribute-scaling-values)
+ - `scale_health` - how the health should be scaled, values see below [here](#attribute-scaling-values)
+ - `scale_damage` - how the damage should be scaled, values see below  [here](#attribute-scaling-values)
+ - `scale_speed` - how the movement_speed should be scaled, values see below   [here](#attribute-scaling-values)
   
 Can be easily setup in the config like this `"minecraft:bat": 1.25`, this will be parsed and converted to:  
 ```json
@@ -33,9 +25,9 @@ Will cause the scaling factor to be evenly distributed between the min and max s
 **Keys:**
  - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10
  - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10
- - `scale_health` - how the health should be scaled, values see page start [here](#attribute-scaling-values)
- - `scale_damage` - how the damage should be scaled, values see page start [here](#attribute-scaling-values)
- - `scale_speed` - how the movement_speed should be scaled, values see page start  [here](#attribute-scaling-values)
+ - `scale_health` - how the health should be scaled, values see below  [here](#attribute-scaling-values)
+ - `scale_damage` - how the damage should be scaled, values see below  [here](#attribute-scaling-values)
+ - `scale_speed` - how the movement_speed should be scaled, values see below   [here](#attribute-scaling-values)
   
 **Example:**
 ```json
@@ -57,9 +49,9 @@ So the extreme large and small mobs will spawn less often.
 **Keys:**
  - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10
  - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10
- - `scale_health` - how the health should be scaled, values see page start [here](#attribute-scaling-values)
- - `scale_damage` - how the damage should be scaled, values see page start [here](#attribute-scaling-values)
- - `scale_speed` - how the movement_speed should be scaled, values see page start  [here](#attribute-scaling-values)
+ - `scale_health` - how the health should be scaled, values see below  [here](#attribute-scaling-values)
+ - `scale_damage` - how the damage should be scaled, values see below  [here](#attribute-scaling-values)
+ - `scale_speed` - how the movement_speed should be scaled, values see below   [here](#attribute-scaling-values)
   
 **Example:**
 ```json
@@ -72,3 +64,11 @@ So the extreme large and small mobs will spawn less often.
     "scale_speed": "normal"
 }
 ```
+
+## Attribute Scaling Values
+following values are possible for the previous attribute scaling types
+- none => no scaling for the corresponding attribute
+- normal => same scaling as the mob size
+- square => scaling is squared `(scaling ✱ scaling)`
+- inverse => scaling is inversed, attribute value gets lower when the mob gets larger and vice versa `(1 / scaling)`
+- inverse_square => scaling is squared and inversed `(1 / (scaling ✱ scaling))`
