@@ -71,4 +71,5 @@ following values are possible for the previous attribute scaling types (`scale_h
 - normal => same scaling as the mob size
 - square => scaling is squared `(scaling ✱ scaling)`
 - inverse => scaling is inversed, attribute value gets lower when the mob gets larger and vice versa `(1 / scaling)`
+    - could be used to make larger mobs move slower instead of faster
 - inverse_square => scaling is squared and inversed `(1 / (scaling ✱ scaling))`
