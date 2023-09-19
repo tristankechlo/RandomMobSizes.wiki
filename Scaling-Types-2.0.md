@@ -37,7 +37,7 @@ Will cause the scaling factor to be evenly distributed between the min and max s
     "max_scaling": 1.5,
     "scale_health": "normal",
     "scale_damage": "normal",
-    "scale_speed": "normal"
+    "scale_speed": "inverse"
 }
 ```
 
@@ -61,7 +61,7 @@ So the extreme large and small mobs will spawn less often.
     "max_scaling": 1.5,
     "scale_health": "normal",
     "scale_damage": "normal",
-    "scale_speed": "normal"
+    "scale_speed": "inverse"
 }
 ```
 
