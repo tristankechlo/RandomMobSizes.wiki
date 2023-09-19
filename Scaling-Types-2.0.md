@@ -14,7 +14,7 @@ Can be easily setup in the config like this `"minecraft:bat": 1.25`, this will b
     "scaling": 1.25,
     "scale_health": "normal",
     "scale_damage": "normal",
-    "scale_speed": "normal"
+    "scale_speed": "inverse"
 }
 ```
 This would cause all newly spawned bats to be 25% larger than normal, their attributes (health, damage and speed) would be scaled alongside.
