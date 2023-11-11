@@ -38,37 +38,26 @@ the default config will look like this
 ```json
 {
     "default_scaling": {
-        "type": "gaussian",
-        "min_scaling": 0.5,
-        "max_scaling": 1.5,
-        "scale_health": "normal",
-        "scale_damage": "normal",
-        "scale_speed": "inverse"
+        "type": "static",
+        "scaling": 1.0,
+        "scale_health": "none",
+        "scale_damage": "none",
+        "scale_speed": "none"
     },
-    "include_list": [ "minecraft:*" ],
-    "exclude_list": [ "minecraft:shulker", "minecraft:wither" ],
+    "include_list": [
+        "minecraft:*"
+    ],
+    "exclude_list": [
+        "minecraft:shulker",
+        "minecraft:wither"
+    ],
     "keep_scaling_on_conversion": true,
     "scaling_overrides": {
-        "minecraft:chicken": {
-            "type": "uniform",
-            "min_scaling": 0.5,
-            "max_scaling": 1.5,
-            "scale_health": "square",
-            "scale_damage": "none",
-            "scale_speed": "inverse_square"
-        },
         "minecraft:cow": {
             "type": "gaussian",
             "min_scaling": 0.5,
             "max_scaling": 1.5,
-            "scale_health": "normal",
-            "scale_damage": "normal",
-            "scale_speed": "inverse"
-        },
-        "minecraft:sheep": {
-            "type": "gaussian",
-            "min_scaling": 0.5,
-            "max_scaling": 1.5,
+            "close_to_original": false,
             "scale_health": "normal",
             "scale_damage": "normal",
             "scale_speed": "inverse"
@@ -77,9 +66,67 @@ the default config will look like this
             "type": "gaussian",
             "min_scaling": 0.5,
             "max_scaling": 1.5,
+            "close_to_original": false,
             "scale_health": "normal",
             "scale_damage": "normal",
             "scale_speed": "inverse"
+        },
+        "minecraft:chicken": {
+            "type": "uniform",
+            "min_scaling": 0.5,
+            "max_scaling": 1.5,
+            "scale_health": "square",
+            "scale_damage": "none",
+            "scale_speed": "inverse_square"
+        },
+        "minecraft:frog": {
+            "type": "gaussian",
+            "min_scaling": 0.5,
+            "max_scaling": 1.5,
+            "close_to_original": false,
+            "scale_health": "normal",
+            "scale_damage": "normal",
+            "scale_speed": "inverse"
+        },
+        "minecraft:sheep": {
+            "type": "gaussian",
+            "min_scaling": 0.5,
+            "max_scaling": 1.5,
+            "close_to_original": false,
+            "scale_health": "normal",
+            "scale_damage": "normal",
+            "scale_speed": "inverse"
+        },
+        "minecraft:zombie": {
+            "type": "difficulty",
+            "peaceful": {
+                "type": "static",
+                "scaling": 1.3,
+                "scale_health": "normal",
+                "scale_damage": "normal",
+                "scale_speed": "inverse"
+            },
+            "easy": {
+                "type": "static",
+                "scaling": 1.15,
+                "scale_health": "normal",
+                "scale_damage": "normal",
+                "scale_speed": "inverse"
+            },
+            "normal": {
+                "type": "static",
+                "scaling": 1.0,
+                "scale_health": "normal",
+                "scale_damage": "normal",
+                "scale_speed": "inverse"
+            },
+            "hard": {
+                "type": "static",
+                "scaling": 0.75,
+                "scale_health": "normal",
+                "scale_damage": "normal",
+                "scale_speed": "inverse"
+            }
         }
     }
 }
