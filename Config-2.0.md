@@ -13,12 +13,12 @@ You can check if the config has a valid json-syntax with [this website](https://
 This scaling will be applied that are listed inside the whitelist, unless they are also listed in the blacklist.  
 If an entity has an entry in `scaling_overrides`, that scaling will be used instead of this default scaling.
 
-### whitelist
+### include_list
 **Datatype**: JsonArray => array/list of strings where each entry is a registered minecraft entity  
 All entities listed in here will have the scaling from `default_scaling` applied, unless they are blacklisted or additionally defined in `scaling_overrides`.  
 Supports wildcards to add all entities from another mod. Example `minecraft:*`  
 
-### blacklist
+### exclude_list
 **Datatype**: JsonArray => array/list of strings where each entry is a registered minecraft entity  
 All entities listed in here will not have the `default_scaling` applied, they still can have an entry in `scaling_overrides`.  
 Supports wildcards to add all entities from another mod. Example `minecraft:*`  
@@ -45,8 +45,8 @@ the default config will look like this
         "scale_damage": "normal",
         "scale_speed": "inverse"
     },
-    "whitelist": [ "minecraft:*" ],
-    "blacklist": [ "minecraft:shulker", "minecraft:wither" ],
+    "include_list": [ "minecraft:*" ],
+    "exclude_list": [ "minecraft:shulker", "minecraft:wither" ],
     "keep_scaling_on_conversion": true,
     "scaling_overrides": {
         "minecraft:chicken": {
