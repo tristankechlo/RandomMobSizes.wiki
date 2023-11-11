@@ -65,6 +65,28 @@ So the extreme large and small mobs will spawn less often.
 }
 ```
 
+## Difficulty based Scaling
+Can be used to have different mob scalings when the gamemode changes.  
+For each gamemode the value is also expected to be a scaling type.  
+All keys are optional, for not specfied keys, a static scaling of 1.0 will be used.
+
+**Keys**
+ - `peaceful` - the scaling to choose when gamemode is peaceful
+ - `easy` - the scaling to choose when gamemode is easy
+ - `normal` - the scaling to choose when gamemode is normal
+ - `hard` - the scaling to choose when gamemode is hard
+
+**Example**
+```json
+{
+    "type": "difficulty",
+    "peaceful": 1.3,
+    "easy": 1.15,
+    "normal": 1.0,
+    "hard": 0.75
+}
+```
+
 ## Attribute Scaling Values
 following values are possible for the previous attribute scaling types (`scale_health`, `scale_damage` and `scale_speed`)
 - none => no scaling for the corresponding attribute
