@@ -49,6 +49,7 @@ So the extreme large and small mobs will spawn less often.
 **Keys:**
  - `min_scaling` - The minimum scaling factor. This is a number between 0 and 10
  - `max_scaling` - The maximum scaling factor. This is a number between 0 and 10
+ - `close_to_original` - when true, the mean of the gaussian distribution is dynamically calculated so that most mobs are sized close to their original size (which is 1.0)
  - `scale_health` - how the health should be scaled, values see below  [here](#attribute-scaling-values)
  - `scale_damage` - how the damage should be scaled, values see below  [here](#attribute-scaling-values)
  - `scale_speed` - how the movement_speed should be scaled, values see below   [here](#attribute-scaling-values)
@@ -59,6 +60,7 @@ So the extreme large and small mobs will spawn less often.
     "type": "gaussian",
     "min_scaling": 0.5,
     "max_scaling": 1.5,
+    "close_to_original": false,
     "scale_health": "normal",
     "scale_damage": "normal",
     "scale_speed": "inverse"
